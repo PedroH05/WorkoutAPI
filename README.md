@@ -72,28 +72,36 @@ pip install -r requirements.txt
 ---
 
 ### Subir o banco de dados
+```bash
 make run-docker
+````
 
 ---
 
 ### Criar uma nova migration
+```bash
 make create-migrations d="nome_da_migration"
+```
 
 ---
 
 ### Executar as migrations
+```bash
 make run-migrations
+```
 
 ---
 
 ### Rodar a API
+```bash
 make run
-
+```
 ---
 
 ### Acesse a documentação interativa em:
+```bash
 http://127.0.0.1:8000/docs
-
+```
 ---
 
 ## Funcionalidades:
